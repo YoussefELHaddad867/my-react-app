@@ -68,13 +68,18 @@ export default function Body() {
   ];
 
   return (
+<<<<<<< HEAD
     <>
+=======
+    <section className="w-full bg-white py-12 pb-16">
+>>>>>>> 43c04f63b1ac8c7f5fc66aa59354de43e2e37200
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap');
         .font-syne { font-family: 'Syne', sans-serif; }
         .font-dm   { font-family: 'DM Sans', sans-serif; }
       `}</style>
 
+<<<<<<< HEAD
       {/* ── FEATURES SECTION ── */}
       <section className="w-full bg-white py-12 pb-16">
         <div className="max-w-7xl mx-auto px-10">
@@ -203,5 +208,47 @@ export default function Body() {
         </div>
       </section>
     </>
+=======
+      <div className="max-w-7xl mx-auto px-10">
+
+        {/* Section Header */}
+        <div className="text-center mb-12">
+          <h2 className="font-syne font-extrabold text-5xl text-gray-900 tracking-tight leading-tight mb-4">
+            Main Features
+          </h2>
+          <p className="font-dm text-lg text-gray-500 max-w-xl mx-auto leading-relaxed">
+            There are many variations of passages of Lorem Ipsum available but the majority
+            have suffered alteration in some form.
+          </p>
+        </div>
+
+        {/* Cards Grid */}
+        <div className="grid grid-cols-3 gap-4">
+          {features.map((f) => (
+            <div
+              key={f.title}
+              className="bg-white border border-gray-100 rounded-2xl p-10  minHeight:280px transition-all duration-200 hover:border-gray-200 hover:bg-gray-50 cursor-default"
+            >
+              {/* Icon */}
+              <div className={`w-11 h-11 ${f.iconBg} rounded-xl flex items-center justify-center mb-5`}>
+                {f.icon}
+              </div>
+
+              {/* Title */}
+              <div className="font-syne font-bold text-base text-gray-900 mb-2.5 tracking-tight">
+                {f.title}
+              </div>
+
+              {/* Description */}
+              <div className="font-dm text-sm text-gray-500 leading-relaxed">
+                {f.desc}
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+>>>>>>> 43c04f63b1ac8c7f5fc66aa59354de43e2e37200
   );
 }

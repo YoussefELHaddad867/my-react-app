@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useState, useRef, useEffect } from "react";
 
 export default function Header() {
@@ -29,6 +30,14 @@ export default function Header() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+=======
+import { useState } from "react";
+
+export default function Header() {
+  const [active, setActive] = useState("Home");
+  const links = ["Home", "About", "Blog", "Support"];
+
+>>>>>>> 43c04f63b1ac8c7f5fc66aa59354de43e2e37200
   return (
     <div className="bg-white">
       <style>{`
@@ -42,6 +51,7 @@ export default function Header() {
         @keyframes drift1{from{transform:translate(0,0)}to{transform:translate(30px,20px)}}
         @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-20px,15px)}}
         @keyframes drift3{from{transform:translate(0,0)}to{transform:translate(15px,-25px)}}
+<<<<<<< HEAD
         .dropdown-enter {
           opacity: 0;
           transform: translateY(-8px);
@@ -54,6 +64,12 @@ export default function Header() {
 
       {/* ── NAVBAR ── */}
       <nav className="w-full border-b border-gray-100 bg-white relative z-999">
+=======
+      `}</style>
+
+      {/* ── NAVBAR ── */}
+      <nav className="w-full border-b border-gray-100 bg-white relative z-10">
+>>>>>>> 43c04f63b1ac8c7f5fc66aa59354de43e2e37200
         <div className="max-w-7xl mx-auto px-10 h-20 flex items-center justify-between">
 
           {/* Logo */}
@@ -84,6 +100,7 @@ export default function Header() {
                 </button>
               </li>
             ))}
+<<<<<<< HEAD
 
             {/* Pages Dropdown */}
             <li className="relative" ref={dropdownRef}>
@@ -124,6 +141,15 @@ export default function Header() {
                   ))}
                 </div>
               )}
+=======
+            <li>
+              <button className="font-dm text-base text-gray-500 px-4 py-1.5 rounded-lg border-none bg-transparent cursor-pointer hover:bg-gray-100 hover:text-gray-900 transition-all duration-150 flex items-center gap-1">
+                Pages
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </button>
+>>>>>>> 43c04f63b1ac8c7f5fc66aa59354de43e2e37200
             </li>
           </ul>
 
